@@ -1,6 +1,9 @@
-qcom-adreno (1.887.7-3) UNRELEASED; urgency=medium
+qcom-adreno (1.887.8+resolute-1) UNRELEASED; urgency=medium
 
   [ Maintainers.pkg-qcom-adreno ]
+  * Improve runtime performance by optimizing internal list management.
+  * Enhance compiler support for additional constant capture scenarios.
+  * Add support for C523 and C314 chip IDs.
   * debian: Replace upstream.conf version tracking with debian/watch.
   * debian/watch: Scope the Artifactory artifact search to the
     qsc_releases-cache repository to avoid matching unrelated repos.
