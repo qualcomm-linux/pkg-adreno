@@ -1,8 +1,11 @@
-qcom-adreno (1.887.7-3~) UNRELEASED; urgency=medium
+qcom-adreno (1.887.7-3) UNRELEASED; urgency=medium
 
-  * WIP — update changelog before next release
+  [ Maintainers.pkg-qcom-adreno ]
+  * debian: Replace upstream.conf version tracking with debian/watch.
+  * debian/watch: Scope the Artifactory artifact search to the
+    qsc_releases-cache repository to avoid matching unrelated repos.
 
- -- Maintainers.pkg-qcom-adreno <Maintainers.pkg-qcom-adreno@qualcomm.com>  Mon, 30 Nov 2026 17:42:04 +0000
+ -- Maintainers.pkg-qcom-adreno <Maintainers.pkg-qcom-adreno@qualcomm.com>  Wed, 02 Dec 2026 00:19:05 +0000
 
 qcom-adreno (1.887.7-2) resolute; urgency=medium
 
