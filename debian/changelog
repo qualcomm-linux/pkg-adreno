@@ -1,9 +1,9 @@
-adreno (1.887.8+deb13-0qli1~) UNRELEASED; urgency=medium
+adreno (1.887.8+deb13-0qli1) trixie; urgency=medium
 
   [ Agathe Porte ]
   * New upstream release
 
- -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Mon, 07 Dec 2026 11:49:18 +0100
+ -- Debusine Action Bot <noreply@bot.invalid>  Mon, 07 Dec 2026 13:17:18 +0000
 
 adreno (1.887.7-0qli1~bpo13+1) trixie; urgency=medium
 
