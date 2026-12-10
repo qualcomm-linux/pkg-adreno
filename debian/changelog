@@ -1,4 +1,4 @@
-qcom-adreno (1.887.8+resolute-1) UNRELEASED; urgency=medium
+qcom-adreno (1.887.8+resolute-1) resolute; urgency=medium
 
   [ Maintainers.pkg-qcom-adreno ]
   * Improve runtime performance by optimizing internal list management.
@@ -8,7 +8,7 @@ qcom-adreno (1.887.8+resolute-1) UNRELEASED; urgency=medium
   * debian/watch: Scope the Artifactory artifact search to the
     qsc_releases-cache repository to avoid matching unrelated repos.
 
- -- Maintainers.pkg-qcom-adreno <Maintainers.pkg-qcom-adreno@qualcomm.com>  Wed, 02 Dec 2026 00:19:05 +0000
+ -- GitHub Service Bot <githubservice@qti.qualcomm.com>  Thu, 10 Dec 2026 17:24:07 +0000
 
 qcom-adreno (1.887.7-2) resolute; urgency=medium
 
