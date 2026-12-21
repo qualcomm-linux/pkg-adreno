@@ -1,6 +1,23 @@
-qcom-adreno (1.887.8+resolute-2~) UNRELEASED; urgency=medium
+qcom-adreno (1.907.2+resolute-1) UNRELEASED; urgency=medium
 
-  * WIP — update changelog before next release
+  [ Maintainers.pkg-qcom-adreno ]
+  * Add multi-GPU support across EGL, OpenGL ES, and Vulkan.
+  * Enable independent GPU enumeration, selection, and device initialization.
+  * Improve GPU-specific memory management, synchronization, and context
+    handling.
+  * Support per-GPU device capabilities, extensions, and properties.
+  * Add explicit GPU selection support through EGL extensions.
+  * Improve multi-GPU compatibility across supported Linux platforms.
+  * Add dual page table support with unified memory management.
+  * Improve shader compilation, caching, and performance monitoring across
+    multiple GPUs.
+  * Fix EGL context lifecycle, device initialization, and resource cleanup
+    issues.
+  * Improve Wayland buffer management and Vulkan swapchain presentation.
+  * Fix Vulkan surface format filtering and capability reporting.
+  * Improve memory coherency, cache operations, and error handling.
+  * Fix GPU driver crashes and improve stability.
+  * Improve A8x NV12 Y/UV plane handling.
 
  -- Maintainers.pkg-qcom-adreno <Maintainers.pkg-qcom-adreno@qualcomm.com>  Thu, 10 Dec 2026 17:33:48 +0000
 
@@ -27,13 +44,20 @@ qcom-adreno (1.887.7-2) resolute; urgency=medium
 qcom-adreno (1.887.7-1) resolute; urgency=medium
 
   [ Maintainers.pkg-qcom-adreno ]
-  * Improve Wayland graphics initialization by adding fallback support for the DRM primary device node.
-  * Improve DMA-BUF memory handling by ensuring heap file descriptors are safely initialized.
-  * Enhance runtime stability by keeping required graphics libraries loaded during application teardown.
-  * Improve instruction validation by adding a previously missing instruction to the validator initialization table.
-  * Update OpenCL image handling by removing an obsolete sampler-value restriction for read_image built-ins.
-  * Improve OpenCL program linking by preserving the correct failure state when clLinkProgram fails.
-  * Improve compiler robustness by safely reporting unresolved global values instead of failing unexpectedly.
+  * Improve Wayland graphics initialization by adding fallback support for
+    the DRM primary device node.
+  * Improve DMA-BUF memory handling by ensuring heap file descriptors are
+    safely initialized.
+  * Enhance runtime stability by keeping required graphics libraries loaded
+    during application teardown.
+  * Improve instruction validation by adding a previously missing
+    instruction to the validator initialization table.
+  * Update OpenCL image handling by removing an obsolete sampler-value
+    restriction for read_image built-ins.
+  * Improve OpenCL program linking by preserving the correct failure state
+    when clLinkProgram fails.
+  * Improve compiler robustness by safely reporting unresolved global
+    values instead of failing unexpectedly.
 
   [ GitHub Service Bot ]
   * New upstream release (Artifactory tag: 261116)
@@ -48,7 +72,8 @@ qcom-adreno (1.887.6-1) resolute; urgency=medium
   * Fix compiler handling of untyped pointer operations.
   * Correct compiler library macro references.
   * Add configurable shared library naming support.
-  * Improve swapchain image acquisition efficiency by avoiding unnecessary synchronization steps.
+  * Improve swapchain image acquisition efficiency by avoiding unnecessary
+    synchronization steps.
   * Restrict debug-only functionality to debug builds.
   * Improve rendering reliability in affected configurations.
   * Disable a rendering optimization to ensure correct rendering behavior.
@@ -84,9 +109,11 @@ qcom-adreno (1.887.3-1) resolute; urgency=medium
   [ Maintainers.pkg-qcom-adreno ]
   * Fix external memory import/export interoperability for DMA buffers.
   * Resolve memory management and identifier consistency issues.
-  * Enable compressed memory support for shared buffers and swapchain images on Linux.
+  * Enable compressed memory support for shared buffers and swapchain
+    images on Linux.
   * Improve buffer import accuracy by using actual pixel dimensions and formats.
-  * Clean up platform-specific code paths and revert stability-impacting changes.
+  * Clean up platform-specific code paths and revert stability-impacting
+    changes.
 
   [ GitHub Service Bot ]
   * New upstream release (Artifactory tag: 261007)
