@@ -1,4 +1,4 @@
-adreno (1.907.3+deb13-0qli1~) UNRELEASED; urgency=medium
+adreno (1.907.3+deb13-0qli1) trixie; urgency=medium
 
   [ Sumant Gupta ]
   * New upstream release.
@@ -6,7 +6,7 @@ adreno (1.907.3+deb13-0qli1~) UNRELEASED; urgency=medium
   [ Agathe Porte ]
   * Revert "d/watch: s/trixie/deb13/ and s/forky/deb14/"
 
- -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Tue, 29 Dec 2026 14:05:23 +0100
+ -- Debusine Action Bot <noreply@bot.invalid>  Tue, 29 Dec 2026 13:10:06 +0000
 
 adreno (1.907.2+deb13-0qli1) trixie; urgency=medium
 
