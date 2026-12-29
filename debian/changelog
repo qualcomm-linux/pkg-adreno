@@ -3,7 +3,7 @@ adreno (1.907.3+deb13-0qli1~) UNRELEASED; urgency=medium
   [ Sumant Gupta ]
   * New upstream release.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Wed, 16 Dec 2026 15:06:27 +0000
+ -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Tue, 29 Dec 2026 13:59:05 +0100
 
 adreno (1.907.2+deb13-0qli1) trixie; urgency=medium
 
